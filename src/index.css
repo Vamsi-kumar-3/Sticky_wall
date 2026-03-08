@@ -1,0 +1,7 @@
+@import "tailwindcss";
+/* Specifically hide the horizontal scrollbar track */
+/* Target the class we just added */
+.no-scrollbar::-webkit-scrollbar {
+    display: none; /* Safely hides the whole scrollbar in Chrome/Safari */
+}
+
